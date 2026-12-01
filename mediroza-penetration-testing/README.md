@@ -8,6 +8,17 @@ The exercise involved conducting an authorised black-box web application penetra
 
 The assessment covered reconnaissance, web enumeration, vulnerability identification, controlled exploitation, password security testing, risk assessment and technical reporting.
 
+## Project Documentation
+
+📄 **[View Full Penetration Testing Report](Mediroza-Penetration-Testing-Report.pdf)**
+
+The report contains:
+- Reconnaissance and service enumeration results.
+- Web application vulnerability assessment.
+- Proof of exploitation and technical evidence.
+- PDF password security assessment.
+- Risk classifications and remediation recommendations.
+
 ## Objectives
 
 - Identify exposed services and potential attack surfaces.
